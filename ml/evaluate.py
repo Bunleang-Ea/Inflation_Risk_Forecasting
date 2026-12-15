@@ -1,9 +1,14 @@
 """
 Step 4 – Evaluation: metrics and figures for the final model on the TEST set.
 """
+import sys
+
 import matplotlib
 
-matplotlib.use("Agg")  # save figures without opening a window
+# Force a headless backend when nobody is watching (API server, CLI, tests).
+# Inside Jupyter we keep the inline backend so notebook plots still render.
+if "ipykernel" not in sys.modules:
+    matplotlib.use("Agg")  # save figures without opening a window
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd

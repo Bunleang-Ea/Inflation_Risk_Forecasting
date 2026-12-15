@@ -122,10 +122,10 @@ with st.expander("📖 Indicator Definitions & Economic Methodology", expanded=T
 
             #### **5. Inflation Regime (Risk Threshold Classification)**
             * **What it is:** A policy-driven macroeconomic risk category indicating price stability health:
-              * 🟢 **Low / Stable ($\le 3.0\%$)**: Price stability corridor supporting sustainable growth and stable purchasing power.
-              * 🟡 **Moderate Watchlist ($3.0\% - 5.0\%$)**: Emerging price pressures; requires close surveillance.
-              * 🟠 **Elevated Risk ($5.0\% - 8.0\%$)**: Notable cost-of-living impact; signals potential monetary tightening.
-              * 🔴 **Critical Shock ($> 8.0\%$)**: High inflation crisis (e.g. 2008 global commodity shock at 35.57%).
+              * 🟢 **Low / Stable ($\\le 3.0\\%$)**: Price stability corridor supporting sustainable growth and stable purchasing power.
+              * 🟡 **Moderate Watchlist ($3.0\\% - 5.0\\%$)**: Emerging price pressures; requires close surveillance.
+              * 🟠 **Elevated Risk ($5.0\\% - 8.0\\%$)**: Notable cost-of-living impact; signals potential monetary tightening.
+              * 🔴 **Critical Shock ($> 8.0\\%$)**: High inflation crisis (e.g. 2008 global commodity shock at 35.57%).
             """
         )
 

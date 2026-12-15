@@ -9,3 +9,4 @@ db.sqlite3
 .pytest_cache/
 .ipynb_checkpoints/
 data/processed/*.csv
+.run/
